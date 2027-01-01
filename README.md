@@ -51,7 +51,7 @@ To-do:
 * wow improvement to be done 2.
 
 ## Contributing
-See [CONTRIBUTING.md](./CONTRIBUTING.md).
+See the [general contribution rules](https://github.com/energiegedrag-nl/.github/blob/main/CONTRIBUTING.md) of energiegedrag-nl.
 
 ## Status
 Project is: _in progress_, _finished_, _no longer continued_ and why?
